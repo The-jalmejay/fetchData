@@ -1,0 +1,59 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.container{
+  max-width: 1200px;
+}
+.header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  
+}
+.header-input{
+  width: 500px;
+  height: 40px;
+  border: 1px solid #ccc;
+  padding: 0 10px;
+  margin: 0 10px;
+  background-color: black;
+}
+.header-btn{
+  height: 40px;
+  border: 1px solid #ccc;
+  padding: 0 10px;
+  margin: 0 10px;;
+  border-radius: 0;
+  background-color: black;
+}
+.table-row{
+  display: grid;
+  grid-template-columns: 80px 1fr 1fr 0.5fr 1.2fr 1fr 1.8fr;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  margin: 10px 30px;
+}
+.table-row-img{
+  width:40px;
+  height: 40px;
+  object-fit: cover;
+  
+}
+.table-row-name{
+  text-align: left;
+}
+.table-row-current-price, .table-row-change-percentage-24h, .table-row-market-cap{
+text-align: right;
+}
+.red{
+  color: red;
+}
+.green{
+  color: green;
+}
